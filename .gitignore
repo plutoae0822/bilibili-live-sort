@@ -1,0 +1,14 @@
+# 依赖与构建产物
+node_modules/
+dist/
+*.zip
+
+# 测试临时文件
+test_out.txt
+*.log
+
+# 系统/编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
