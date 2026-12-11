@@ -1,3 +1,5 @@
+用途：去掉不感兴趣、从不关注的直播间，避免信息过于冗余、快速定位自己想看的直播间；可以自定义展示顺序，更改展示优先级。但ui不能保持原版风格
+
 # B站直播列表自定义排序（Chrome 扩展 v1.5.7）
 
 [![tests](https://github.com/plutoae0822/bilibili-live-sort/actions/workflows/tests.yml/badge.svg)](https://github.com/plutoae0822/bilibili-live-sort/actions/workflows/tests.yml)
