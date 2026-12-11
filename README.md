@@ -24,6 +24,12 @@ v1.5.2 起：旧版本自动写入的「自绘=开」会被**一次性迁回原�
 | 正在直播 | <https://t.bilibili.com/> 左侧「正在直播」栏目 |
 | 我的关注 | <https://link.bilibili.com/p/center/index#/user-center/follow/1> |
 
+## 界面示意
+
+![界面示意](docs/preview.svg)
+
+> 示意图：左侧是扩展面板，右侧是按你的顺序排列后的九宫格（原生模式下就是 B 站自己的卡片）。
+
 ## B 站原版是怎么更新直播状态的
 
 网页端**不是长连接推送，而是 HTTP 轮询**（长连接只用在直播间页面的弹幕）。它用三样东西：
@@ -150,11 +156,15 @@ bilibili-live-sort/
 ├─ content.js           # 面板、列表、原生数据级排序、接管视图、拉取关注、黑名单
 ├─ content.css
 ├─ icons/
+├─ docs/preview.svg     # README 里的界面示意图
 ├─ test/
 │  ├─ core.test.cjs     # 20 个用例
 │  └─ content.test.cjs  # 34 个用例（假 DOM + 假 Vue 实例 + 假接口）
 ├─ tools/make-icons.py
-├─ .github/workflows/tests.yml   # push / PR 自动跑测试
+├─ .github/
+│  ├─ workflows/tests.yml     # push / PR 自动跑测试
+│  ├─ workflows/release.yml   # 打 tag 自动打包并挂到 Release
+│  └─ ISSUE_TEMPLATE/         # Bug / 功能建议 表单
 ├─ CHANGELOG.md
 ├─ LICENSE              # MIT
 └─ README.md
@@ -168,9 +178,17 @@ node test/content.test.cjs
 ## 开发与发布
 
 - 改完代码后在 `chrome://extensions` 点扩展的刷新图标即可生效，无需构建。
-- 打包给他人：只压 `manifest.json / core.js / content.js / content.css / icons/ / README.md`，
-  仓库根目录的脚本会生成 `bilibili-live-sort-<version>.zip`（已在 `.gitignore` 里忽略，不要提交）。
-- 提 PR 前跑一遍上面的两个测试，CI 也会跑。
+- 提 PR 前跑一遍上面的两个测试，CI 也会在 push / PR 时跑。
+- 发版：**打 tag 并 push** 即可，`release` 工作流会跑测试、打包并自动创建 Release：
+
+```powershell
+git tag v1.5.8
+git push origin v1.5.8
+```
+
+- 本地手工打包（不依赖 CI）：只压 `manifest.json / core.js / content.js / content.css / icons/ / README.md`，
+  产物 `bilibili-live-sort-<version>.zip` 已在 `.gitignore` 里忽略，不要提交进仓库。
+- 遇到问题请用仓库的 **Issues** 表单提交，Bug 表单会提示你附上 `__lpLiveSort.diagnose()` 的结果。
 
 ## 免责声明
 

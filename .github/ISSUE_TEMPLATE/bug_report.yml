@@ -1,0 +1,74 @@
+name: Bug 反馈
+description: 报告排序、直播状态、界面或接口相关的问题
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。提交前请先：
+        1. 在 `chrome://extensions` 里点一下刷新，并刷新 B 站页面；
+        2. 按 `F12` 打开控制台，执行 `__lpLiveSort.diagnose()`；
+        3. 把结果贴到下面的「diagnose 输出」里（可以把主播名打码）。
+  - type: input
+    id: version
+    attributes:
+      label: 扩展版本
+      description: chrome://extensions 里显示的版本号
+      placeholder: "1.5.7"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 当前模式
+      options:
+        - 原生模式（面板显示「原生模式」）
+        - 自绘模式（面板显示「自绘模式」）
+        - 面板显示「原生模式还没生效」
+        - 不确定
+    validations:
+      required: true
+  - type: dropdown
+    id: page
+    attributes:
+      label: 出问题的页面
+      options:
+        - 动态页（t.bilibili.com）左侧「正在直播」
+        - 我的关注（link.bilibili.com 九宫格）
+        - 两个页面都有
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: 现象与期望
+      description: 实际发生了什么？你期望是什么？
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开 ...
+        2. 点「排序列表」
+        3. 拖动第 3 行到最前
+        4. 页面刷新后顺序没有保存
+  - type: textarea
+    id: diagnose
+    attributes:
+      label: diagnose 输出
+      description: F12 → 控制台 → `__lpLiveSort.diagnose()` 的完整结果
+      render: json
+  - type: input
+    id: env
+    attributes:
+      label: 浏览器与系统
+      placeholder: "Chrome 131 / Windows 11"
+  - type: textarea
+    id: console
+    attributes:
+      label: 控制台报错（可选）
+      description: 有红色报错的话贴上来，注意不要把 Cookie / token 贴出来
+      render: text

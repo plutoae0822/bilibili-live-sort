@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="470" viewBox="0 0 1000 470" role="img" aria-label="界面示意图">
+  <rect width="1000" height="470" fill="#f6f7f9"/>
+  <text x="500" y="30" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif"
+        font-size="14" fill="#61666d">示意图：左侧为扩展面板，右侧为按你的顺序排序后的九宫格（实际以 B 站页面为准）</text>
+
+  <!-- 左侧面板 -->
+  <g>
+    <rect x="28" y="56" width="268" height="300" rx="12" fill="#181a21"/>
+    <rect x="28" y="56" width="268" height="44" rx="12" fill="#20222b"/>
+    <rect x="40" y="68" width="20" height="20" rx="5" fill="#00aeec"/>
+    <text x="50" y="83" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#ffffff" font-weight="700">⇅</text>
+    <text x="70" y="83" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="13" fill="#e8eaf0" font-weight="600">直播排序</text>
+    <text x="278" y="83" text-anchor="end" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#9aa3b2">原生模式</text>
+
+    <rect x="40" y="112" width="244" height="44" rx="8" fill="rgba(0,174,236,0.14)" stroke="rgba(0,174,236,0.55)"/>
+    <text x="52" y="130" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#bfe9ff">原生模式：B 站原版界面，已按你的顺序排列</text>
+    <text x="52" y="146" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="10" fill="#8fb9cd">402 个 · 已隐藏 3</text>
+
+    <rect x="40" y="166" width="244" height="34" rx="8" fill="#1b2a33" stroke="rgba(0,174,236,0.6)"/>
+    <text x="162" y="188" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#cdefff" font-weight="600">开始拖动排序</text>
+
+    <rect x="40" y="210" width="118" height="32" rx="8" fill="#22242c" stroke="rgba(255,255,255,0.14)"/>
+    <text x="99" y="231" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#e8eaf0">排序列表</text>
+    <rect x="166" y="210" width="118" height="32" rx="8" fill="#22242c" stroke="rgba(255,255,255,0.14)"/>
+    <text x="225" y="231" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#e8eaf0">拉取关注</text>
+
+    <rect x="40" y="250" width="118" height="32" rx="8" fill="#22242c" stroke="rgba(255,255,255,0.14)"/>
+    <text x="99" y="271" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#e8eaf0">标记区域</text>
+    <rect x="166" y="250" width="118" height="32" rx="8" fill="#22242c" stroke="rgba(251,114,153,0.4)"/>
+    <text x="225" y="271" text-anchor="middle" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="12" fill="#ffb3c6">清空顺序</text>
+
+    <circle cx="50" cy="305" r="5" fill="none" stroke="#00aeec" stroke-width="1.5"/>
+    <text x="64" y="309" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#c2c9d6">两个页面同步排序</text>
+    <circle cx="50" cy="329" r="5" fill="none" stroke="#00aeec" stroke-width="1.5"/>
+    <text x="64" y="333" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="11" fill="#c2c9d6">新卡片排到最前</text>
+  </g>
+
+  <!-- 右侧九宫格 -->
+  <g font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+    <text x="336" y="72" font-size="13" fill="#18191c" font-weight="600">我的关注</text>
+    <text x="404" y="72" font-size="12" fill="#fb7299">13 人正在直播中</text>
+
+    <!-- 第 1 行 -->
+    <g>
+      <rect x="336" y="90" width="196" height="110" rx="8" fill="#cfe3f7"/>
+      <rect x="348" y="102" width="46" height="18" rx="4" fill="#fb7299"/>
+      <text x="371" y="115" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
+      <rect x="336" y="168" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
+      <circle cx="352" cy="184" r="8" fill="#e8eef5" stroke="#ffffff"/>
+      <text x="366" y="188" font-size="11" fill="#ffffff">皮特174</text>
+    </g>
+    <g>
+      <rect x="548" y="90" width="196" height="110" rx="8" fill="#f3d9e2"/>
+      <rect x="560" y="102" width="46" height="18" rx="4" fill="#fb7299"/>
+      <text x="583" y="115" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
+      <rect x="548" y="168" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
+      <circle cx="564" cy="184" r="8" fill="#efe6ee" stroke="#ffffff"/>
+      <text x="578" y="188" font-size="11" fill="#ffffff">烛灵儿Hikari</text>
+    </g>
+    <g>
+      <rect x="760" y="90" width="196" height="110" rx="8" fill="#e6e2f2"/>
+      <rect x="772" y="102" width="46" height="18" rx="4" fill="#fb7299"/>
+      <text x="795" y="115" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
+      <rect x="760" y="168" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
+      <circle cx="776" cy="184" r="8" fill="#efe9f6" stroke="#ffffff"/>
+      <text x="790" y="188" font-size="11" fill="#ffffff">Asaki大人</text>
+    </g>
+
+    <!-- 第 2 行 -->
+    <g>
+      <rect x="336" y="212" width="196" height="110" rx="8" fill="#f7e2c8"/>
+      <rect x="348" y="224" width="46" height="18" rx="4" fill="#fb7299"/>
+      <text x="371" y="237" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
+      <rect x="336" y="290" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
+      <circle cx="352" cy="306" r="8" fill="#f6ead8" stroke="#ffffff"/>
+      <text x="366" y="310" font-size="11" fill="#ffffff">JDG.Farway远芳芳</text>
+    </g>
+    <g>
+      <rect x="548" y="212" width="196" height="110" rx="8" fill="#e3efe2"/>
+      <rect x="560" y="224" width="46" height="18" rx="4" fill="#00aeec"/>
+      <text x="583" y="237" text-anchor="middle" font-size="10" fill="#ffffff">已选中</text>
+      <rect x="548" y="290" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
+      <circle cx="564" cy="306" r="8" fill="#e6f0e3" stroke="#ffffff"/>
+      <text x="578" y="310" font-size="11" fill="#ffffff">勾檀Mayumi</text>
+    </g>
+    <g>
+      <rect x="760" y="212" width="196" height="110" rx="8" fill="#f0e6ea"/>
+      <rect x="772" y="224" width="46" height="18" rx="4" fill="#fb7299"/>
+      <text x="795" y="237" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
+      <rect x="760" y="290" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
+      <circle cx="776" cy="306" r="8" fill="#f2e8ec" stroke="#ffffff"/>
+      <text x="790" y="310" font-size="11" fill="#ffffff">兮子cc</text>
+    </g>
+
+    <!-- 第 3 行（未开播，置灰） -->
+    <g opacity="0.85">
+      <rect x="336" y="334" width="196" height="110" rx="8" fill="#e9eaee"/>
+      <rect x="348" y="346" width="46" height="18" rx="4" fill="rgba(0,0,0,0.45)"/>
+      <text x="371" y="359" text-anchor="middle" font-size="10" fill="#ffffff">未开播</text>
+      <rect x="336" y="412" width="196" height="32" fill="rgba(0,0,0,0.3)"/>
+      <circle cx="352" cy="428" r="8" fill="#f0f1f3" stroke="#ffffff"/>
+      <text x="366" y="432" font-size="11" fill="#ffffff">老实敦厚的笑笑</text>
+    </g>
+    <g opacity="0.85">
+      <rect x="548" y="334" width="196" height="110" rx="8" fill="#eceaee"/>
+      <rect x="560" y="346" width="46" height="18" rx="4" fill="rgba(0,0,0,0.45)"/>
+      <text x="583" y="359" text-anchor="middle" font-size="10" fill="#ffffff">未开播</text>
+      <rect x="548" y="412" width="196" height="32" fill="rgba(0,0,0,0.3)"/>
+      <circle cx="564" cy="428" r="8" fill="#f1f0f3" stroke="#ffffff"/>
+      <text x="578" y="432" font-size="11" fill="#ffffff">胡桃Usa</text>
+    </g>
+    <g opacity="0.85">
+      <rect x="760" y="334" width="196" height="110" rx="8" fill="#e8e9ec"/>
+      <rect x="772" y="346" width="46" height="18" rx="4" fill="rgba(0,0,0,0.45)"/>
+      <text x="795" y="359" text-anchor="middle" font-size="10" fill="#ffffff">未开播</text>
+      <rect x="760" y="412" width="196" height="32" fill="rgba(0,0,0,0.3)"/>
+      <circle cx="776" cy="428" r="8" fill="#f0f1f4" stroke="#ffffff"/>
+      <text x="790" y="432" font-size="11" fill="#ffffff">CSGO官方赛事</text>
+    </g>
+  </g>
+</svg>

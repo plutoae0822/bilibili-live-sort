@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用说明与排错
+    url: https://github.com/plutoae0822/bilibili-live-sort#readme
+    about: 安装、模式区别、诊断命令都在这里
+  - name: 已知边界
+    url: https://github.com/plutoae0822/bilibili-live-sort#已知边界
+    about: 先看这里，避免重复提问

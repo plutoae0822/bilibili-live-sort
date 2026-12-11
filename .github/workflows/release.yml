@@ -1,0 +1,44 @@
+name: release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 跑测试
+        run: |
+          node test/core.test.cjs
+          node test/content.test.cjs
+
+      - name: 打包扩展
+        run: |
+          set -euo pipefail
+          version="${GITHUB_REF_NAME#v}"
+          rm -rf dist
+          mkdir -p "dist/bilibili-live-sort"
+          cp manifest.json core.js content.js content.css README.md LICENSE "dist/bilibili-live-sort/"
+          cp -r icons "dist/bilibili-live-sort/"
+          cd dist
+          zip -r "../bilibili-live-sort-${version}.zip" bilibili-live-sort
+          cd ..
+          ls -lh "bilibili-live-sort-${version}.zip"
+
+      - name: 发布到 Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: bilibili-live-sort-*.zip
+          generate_release_notes: true
+          fail_on_unmatched_files: true
