@@ -47,7 +47,7 @@
       <text x="371" y="115" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
       <rect x="336" y="168" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
       <circle cx="352" cy="184" r="8" fill="#e8eef5" stroke="#ffffff"/>
-      <text x="366" y="188" font-size="11" fill="#ffffff">皮特174</text>
+      <text x="366" y="188" font-size="11" fill="#ffffff">aaa</text>
     </g>
     <g>
       <rect x="548" y="90" width="196" height="110" rx="8" fill="#f3d9e2"/>
@@ -55,7 +55,7 @@
       <text x="583" y="115" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
       <rect x="548" y="168" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
       <circle cx="564" cy="184" r="8" fill="#efe6ee" stroke="#ffffff"/>
-      <text x="578" y="188" font-size="11" fill="#ffffff">烛灵儿Hikari</text>
+      <text x="578" y="188" font-size="11" fill="#ffffff">bbb</text>
     </g>
     <g>
       <rect x="760" y="90" width="196" height="110" rx="8" fill="#e6e2f2"/>
@@ -63,7 +63,7 @@
       <text x="795" y="115" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
       <rect x="760" y="168" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
       <circle cx="776" cy="184" r="8" fill="#efe9f6" stroke="#ffffff"/>
-      <text x="790" y="188" font-size="11" fill="#ffffff">Asaki大人</text>
+      <text x="790" y="188" font-size="11" fill="#ffffff">ccc</text>
     </g>
 
     <!-- 第 2 行 -->
@@ -73,7 +73,7 @@
       <text x="371" y="237" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
       <rect x="336" y="290" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
       <circle cx="352" cy="306" r="8" fill="#f6ead8" stroke="#ffffff"/>
-      <text x="366" y="310" font-size="11" fill="#ffffff">JDG.Farway远芳芳</text>
+      <text x="366" y="310" font-size="11" fill="#ffffff">ddd</text>
     </g>
     <g>
       <rect x="548" y="212" width="196" height="110" rx="8" fill="#e3efe2"/>
@@ -81,7 +81,7 @@
       <text x="583" y="237" text-anchor="middle" font-size="10" fill="#ffffff">已选中</text>
       <rect x="548" y="290" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
       <circle cx="564" cy="306" r="8" fill="#e6f0e3" stroke="#ffffff"/>
-      <text x="578" y="310" font-size="11" fill="#ffffff">勾檀Mayumi</text>
+      <text x="578" y="310" font-size="11" fill="#ffffff">eee</text>
     </g>
     <g>
       <rect x="760" y="212" width="196" height="110" rx="8" fill="#f0e6ea"/>
@@ -89,7 +89,7 @@
       <text x="795" y="237" text-anchor="middle" font-size="10" fill="#ffffff">直播中</text>
       <rect x="760" y="290" width="196" height="32" fill="rgba(0,0,0,0.35)"/>
       <circle cx="776" cy="306" r="8" fill="#f2e8ec" stroke="#ffffff"/>
-      <text x="790" y="310" font-size="11" fill="#ffffff">兮子cc</text>
+      <text x="790" y="310" font-size="11" fill="#ffffff">fff</text>
     </g>
 
     <!-- 第 3 行（未开播，置灰） -->
@@ -99,7 +99,7 @@
       <text x="371" y="359" text-anchor="middle" font-size="10" fill="#ffffff">未开播</text>
       <rect x="336" y="412" width="196" height="32" fill="rgba(0,0,0,0.3)"/>
       <circle cx="352" cy="428" r="8" fill="#f0f1f3" stroke="#ffffff"/>
-      <text x="366" y="432" font-size="11" fill="#ffffff">老实敦厚的笑笑</text>
+      <text x="366" y="432" font-size="11" fill="#ffffff">ggg</text>
     </g>
     <g opacity="0.85">
       <rect x="548" y="334" width="196" height="110" rx="8" fill="#eceaee"/>
@@ -107,7 +107,7 @@
       <text x="583" y="359" text-anchor="middle" font-size="10" fill="#ffffff">未开播</text>
       <rect x="548" y="412" width="196" height="32" fill="rgba(0,0,0,0.3)"/>
       <circle cx="564" cy="428" r="8" fill="#f1f0f3" stroke="#ffffff"/>
-      <text x="578" y="432" font-size="11" fill="#ffffff">胡桃Usa</text>
+      <text x="578" y="432" font-size="11" fill="#ffffff">hhh</text>
     </g>
     <g opacity="0.85">
       <rect x="760" y="334" width="196" height="110" rx="8" fill="#e8e9ec"/>
@@ -115,7 +115,7 @@
       <text x="795" y="359" text-anchor="middle" font-size="10" fill="#ffffff">未开播</text>
       <rect x="760" y="412" width="196" height="32" fill="rgba(0,0,0,0.3)"/>
       <circle cx="776" cy="428" r="8" fill="#f0f1f4" stroke="#ffffff"/>
-      <text x="790" y="432" font-size="11" fill="#ffffff">CSGO官方赛事</text>
+      <text x="790" y="432" font-size="11" fill="#ffffff">iii</text>
     </g>
   </g>
 </svg>
