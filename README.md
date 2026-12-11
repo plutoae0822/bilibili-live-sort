@@ -1,5 +1,8 @@
 # B站直播列表自定义排序（Chrome 扩展 v1.5.7）
 
+[![tests](https://github.com/plutoae0822/bilibili-live-sort/actions/workflows/tests.yml/badge.svg)](https://github.com/plutoae0822/bilibili-live-sort/actions/workflows/tests.yml)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 ## 自绘和原版为什么有差异（这是上限，不是 bug）
 
 「我的关注」的卡片是 B 站组件内部渲染的节点，DOM 只在它渲染的那 9 个里；要显示别的直播间，只能另造节点。自绘卡片的 HTML/CSS 由扩展自己写，**只能模仿大样式**（16:9 封面、圆角、角标、头像昵称条），字体渲染、封面裁切、阴影层次、hover 动效这些细节不可能和原生像素级一致——这就是自绘方案的上限。
